@@ -1,2 +1,6 @@
-# blog-template-test
-Responsive blog template built with Bootstrap
+# \# Blog Template
+
+# Responsive blog template built with HTML, CSS, and JavaScript.
+
+# 
+
